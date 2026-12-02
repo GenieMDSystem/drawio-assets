@@ -64,9 +64,6 @@
         <mxCell id="LgV1NdFZZTXHdnyuCMqa-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=22;fontColor=#1B1F24;" value="Ignore the bottom nav" vertex="1">
           <mxGeometry height="50" width="260" x="210" y="1140" as="geometry" />
         </mxCell>
-        <mxCell id="LgV1NdFZZTXHdnyuCMqa-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=13;fontColor=#1B1F24;" value="Test update" vertex="1">
-          <mxGeometry height="30" width="170" y="1260" as="geometry" />
-        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
